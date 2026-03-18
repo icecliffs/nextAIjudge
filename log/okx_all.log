@@ -1,0 +1,240 @@
+2025-05-11 22:08:56,891 - __main__ - ERROR - 无法检测持仓模式: okx GET https://www.okx.com/api/v5/account/config
+2025-05-11 22:08:56,892 - __main__ - INFO - 启动主循环，开始监控总盈利...
+2025-05-11 22:08:59,896 - __main__ - ERROR - Error fetching positions: okx GET https://www.okx.com/api/v5/asset/currencies
+2025-05-11 22:08:59,898 - __main__ - ERROR - Error fetching positions: okx GET https://www.okx.com/api/v5/asset/currencies
+2025-05-11 22:08:59,983 - __main__ - ERROR - Error fetching positions: okx GET https://www.okx.com/api/v5/asset/currencies
+2025-05-11 22:08:59,984 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:08:59,984 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:09:09,991 - __main__ - ERROR - Error fetching positions: okx GET https://www.okx.com/api/v5/asset/currencies
+2025-05-11 22:09:10,076 - __main__ - ERROR - Error fetching positions: okx GET https://www.okx.com/api/v5/asset/currencies
+2025-05-11 22:09:10,077 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:09:10,077 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:09:10,464 - __main__ - INFO - 程序收到中断信号，开始退出...
+2025-05-11 22:09:11,367 - __main__ - ERROR - 无法检测持仓模式: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:09:11,367 - __main__ - INFO - 启动主循环，开始监控总盈利...
+2025-05-11 22:09:11,412 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:09:11,503 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:09:11,594 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:09:11,594 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:09:11,594 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:09:17,550 - __main__ - INFO - 程序收到中断信号，开始退出...
+2025-05-11 22:09:18,394 - __main__ - ERROR - 无法检测持仓模式: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:09:18,394 - __main__ - INFO - 启动主循环，开始监控总盈利...
+2025-05-11 22:09:18,434 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:09:18,518 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:09:18,611 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:09:18,611 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:09:18,611 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:09:28,661 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:09:28,749 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:09:28,749 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:09:28,749 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:09:38,810 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:09:38,885 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:09:38,885 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:09:38,886 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:09:48,933 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:09:49,024 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:09:49,024 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:09:49,024 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:09:59,070 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:09:59,163 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:09:59,163 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:09:59,163 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:10:09,219 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:10:09,301 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:10:09,301 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:10:09,301 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:10:19,355 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:10:19,430 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:10:19,430 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:10:19,430 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:10:29,479 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:10:29,614 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:10:29,614 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:10:29,614 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:10:39,658 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:10:39,751 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:10:39,751 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:10:39,751 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:10:49,803 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:10:49,885 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:10:49,886 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:10:49,886 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:10:59,941 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:11:00,029 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:11:00,030 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:11:00,030 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:11:10,086 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:11:10,160 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:11:10,160 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:11:10,160 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:11:20,238 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:11:20,295 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:11:20,295 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:11:20,295 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:11:30,346 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:11:30,426 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:11:30,426 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:11:30,426 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:11:40,471 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:11:40,557 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:11:40,557 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:11:40,557 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:11:50,623 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:11:50,690 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:11:50,691 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:11:50,691 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:12:00,747 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:12:00,834 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:12:00,834 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:12:00,834 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:12:10,883 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:12:10,965 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:12:10,965 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:12:10,965 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:12:14,908 - __main__ - INFO - 程序收到中断信号，开始退出...
+2025-05-11 22:12:15,554 - __main__ - ERROR - 无法检测持仓模式: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:12:15,554 - __main__ - INFO - 启动主循环，开始监控总盈利...
+2025-05-11 22:12:15,593 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:12:15,685 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:12:15,766 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:12:15,767 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:12:15,767 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:12:18,678 - __main__ - INFO - 程序收到中断信号，开始退出...
+2025-05-11 22:13:06,854 - __main__ - ERROR - 无法检测持仓模式: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:13:06,856 - __main__ - INFO - 启动主循环，开始监控总盈利...
+2025-05-11 22:13:06,903 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:13:06,991 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:13:07,086 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:13:07,086 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:13:07,086 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:13:17,138 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:13:17,230 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:13:17,231 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:13:17,231 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:13:27,282 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:13:27,366 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:13:27,366 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:13:27,366 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:13:37,432 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:13:37,512 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:13:37,512 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:13:37,512 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:13:47,569 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:13:47,659 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:13:47,659 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:13:47,659 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:13:57,714 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:13:57,815 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:13:57,816 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:13:57,816 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:14:07,873 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:14:07,962 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:14:07,963 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:14:07,963 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:14:18,020 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:14:18,109 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:14:18,109 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:14:18,109 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:14:25,761 - __main__ - INFO - 程序收到中断信号，开始退出...
+2025-05-11 22:14:26,634 - __main__ - ERROR - 无法检测持仓模式: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:14:26,634 - __main__ - INFO - 启动主循环，开始监控总盈利...
+2025-05-11 22:14:26,672 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:14:26,762 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:14:26,857 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:14:26,857 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:14:26,857 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:14:29,681 - __main__ - INFO - 程序收到中断信号，开始退出...
+2025-05-11 22:14:30,352 - __main__ - ERROR - 无法检测持仓模式: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:14:30,353 - __main__ - INFO - 启动主循环，开始监控总盈利...
+2025-05-11 22:14:30,395 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:14:30,487 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:14:30,568 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:14:30,568 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:14:30,568 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:14:40,623 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:14:40,705 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:14:40,705 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:14:40,705 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:14:50,764 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:14:50,845 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:14:50,845 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:14:50,845 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:15:00,902 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:15:00,988 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:15:00,988 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:15:00,988 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:15:11,047 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:15:11,131 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:15:11,131 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:15:11,131 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:15:21,183 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:15:21,267 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:15:21,268 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:15:21,268 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:15:31,505 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:15:31,556 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:15:31,556 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:15:31,556 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:15:41,616 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:15:41,690 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:15:41,690 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:15:41,690 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:15:51,742 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:15:51,828 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:15:51,828 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:15:51,828 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:16:01,904 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:16:01,973 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:16:01,973 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:16:01,973 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:16:12,026 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:16:12,118 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:16:12,118 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:16:12,118 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:16:22,175 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:16:22,258 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:16:22,262 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:16:22,262 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:16:32,310 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:16:32,396 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:16:32,396 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:16:32,399 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:16:42,454 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:16:42,538 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:16:42,538 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:16:42,538 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:16:52,593 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:16:52,674 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:16:52,674 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:16:52,675 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:17:02,725 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:17:02,809 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:17:02,809 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:17:02,809 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:17:12,864 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:17:12,950 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:17:12,950 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:17:12,950 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:17:23,003 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:17:23,084 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:17:23,084 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:17:23,085 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:17:33,151 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:17:33,229 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:17:33,230 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:17:33,230 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:17:43,290 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:17:43,373 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:17:43,373 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:17:43,374 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:17:53,430 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:17:53,509 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:17:53,510 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:17:53,510 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:18:03,575 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:18:03,647 - __main__ - ERROR - Error fetching positions: okx {"msg":"APIKey does not match current environment.","code":"50101"}
+2025-05-11 22:18:03,647 - __main__ - INFO - 当前总盈利: 0.00%
+2025-05-11 22:18:03,647 - __main__ - INFO - 当前总盈利: 0.00%，最高总盈利: 0.00%，当前档位: 无
+2025-05-11 22:18:03,814 - __main__ - INFO - 程序收到中断信号，开始退出...
